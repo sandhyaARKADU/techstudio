@@ -221,7 +221,7 @@ pip install -r requirements.txt
 # Configure environment
 cp .env.example .env
 # Edit .env with your MySQL credentials and AI API keys
-
+    
 # Start the server
 python3 -m uvicorn main:app --host 0.0.0.0 --port 5001 --reload
 ```
